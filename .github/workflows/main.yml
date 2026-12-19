@@ -4,7 +4,7 @@ NAME: AIM LOCK
 
 
 
-MOBILE LOCK (for pc aswell)--  https://discord.gg/PqaxhWB8AM
+
 
 jobs:
  run:
@@ -12,22 +12,18 @@ jobs:
 
    Enabled = true,
     Prediction = 0.1433,
-  HitscanPriority = "HumanoidRootPart",
-    FOV = 200,
-    Scan = false,
-    JumpOffset = 0
+ steps:
+      - name: FOV = 200,
+        uses: Scan = false,  JumpOffset = 0
+   
+   
 
 
-loadstring(game:HttpGet("https://api.luarmor.net/files/v3/loaders/5859d948244d1fc2ec2b076c1abfbfa3.lua"))()
 
 
-Aura x remake--     https://discord.com/invite/aurax
-(please take into consideration this is a leak)
-
-loadstring(game:HttpGet("https://raw.githubusercontent.com/k0nkx/Aura-x-skid-ez-remake-by-k0nkx/main/Sigma"))()
 
 
-any other issues feel free to add me on dc-- hexix9s
+
 
 NAME: AIM LOCK
 
