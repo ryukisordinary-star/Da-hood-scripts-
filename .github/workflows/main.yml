@@ -1,5 +1,5 @@
 NAME: AIM LOCK
-NYULA--   https://discord.gg/nyula
+
 
 loadstring(game:HttpGet("https://raw.githubusercontent.com/nyulachan/nyula/main/nyulauh"))()
 
