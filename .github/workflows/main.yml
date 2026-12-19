@@ -1,13 +1,13 @@
 name: AIM LOCK
 
 
-
+on: framework = {
 
 
 
 jobs:
- run:
-  runs-on: framework = {
+ run: Enabled = true,
+  runs-on Prediction = 0.1433,
 
    Enabled = true,
     Prediction = 0.1433,
